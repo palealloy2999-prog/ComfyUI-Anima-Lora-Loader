@@ -50,7 +50,7 @@ does not recognize this node; use its search widget to add LoRAs.
 ## install
 
 ```
-cd custum_nodes
+cd custom_nodes
 git clone https://github.com/palealloy2999-prog/ComfyUI-Anima-Lora-Loader
 ```
 

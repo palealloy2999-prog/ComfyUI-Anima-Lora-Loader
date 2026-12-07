@@ -39,7 +39,7 @@ BlendはLoRA因子の平均であり、合成された差分の平均ではあ�
 ## install
 
 ```
-cd custum_nodes
+cd custom_nodes
 git clone https://github.com/palealloy2999-prog/ComfyUI-Anima-Lora-Loader
 ```
 
